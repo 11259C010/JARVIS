@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">JARVIS logo</title>
+  <desc id="desc">A luminous blue geometric J inside a circular technology emblem.</desc>
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a8eaff"/><stop offset=".48" stop-color="#36a9f4"/><stop offset="1" stop-color="#14508f"/></linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f3fcff"/><stop offset=".46" stop-color="#80d9ff"/><stop offset="1" stop-color="#2684c8"/></linearGradient>
+    <radialGradient id="bg"><stop stop-color="#123858"/><stop offset="1" stop-color="#071321"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <circle cx="256" cy="256" r="242" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="224" fill="none" stroke="#277bb2" stroke-opacity=".34" stroke-width="2"/>
+  <circle cx="256" cy="256" r="203" fill="none" stroke="url(#ring)" stroke-width="9" filter="url(#glow)"/>
+  <circle cx="256" cy="256" r="182" fill="none" stroke="#82dfff" stroke-opacity=".22" stroke-width="2" stroke-dasharray="7 14"/>
+  <g stroke="url(#ring)" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M256 20v38M256 454v38M20 256h38M454 256h38"/>
+    <path d="M90 90l27 27M395 395l27 27M422 90l-27 27M117 395l-27 27"/>
+  </g>
+  <g fill="#9eeaff" filter="url(#glow)">
+    <circle cx="256" cy="20" r="7"/><circle cx="492" cy="256" r="7"/>
+    <circle cx="256" cy="492" r="7"/><circle cx="20" cy="256" r="7"/>
+  </g>
+  <path d="M190 145h145v48H242v115c0 46-25 70-74 70h-27v-48h20c20 0 29-9 29-29V145z" fill="url(#core)" filter="url(#glow)"/>
+  <path d="M144 405h62" stroke="#53c4ff" stroke-width="9" stroke-linecap="round"/>
+  <path d="M306 405h62" stroke="#53c4ff" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="256" cy="256" r="7" fill="#e8fbff"/>
+</svg>
