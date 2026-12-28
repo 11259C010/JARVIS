@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <meta name="description" content="Privacy information for the JARVIS personal AI assistant project and its public website.">
+  <title>Privacy Policy — JARVIS</title>
+  <link rel="icon" href="assets/jarvis-logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .policy { max-width: 820px; margin: 0 auto; padding: 90px 24px 110px; }
+    .policy h1 { font-size: clamp(2.5rem, 6vw, 4rem); margin: 10px 0 18px; }
+    .policy h2 { font-size: 1.45rem; margin: 38px 0 10px; letter-spacing: -.02em; }
+    .policy p, .policy li { color: var(--muted); }
+    .policy a { color: var(--blue-bright); text-decoration: underline; text-underline-offset: 3px; }
+    .policy .updated { color: #819ab1; font-size: .88rem; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/jarvis-logo.svg" alt="" width="42" height="42"><span>JARVIS</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="https://github.com/11259C010/JARVIS">GitHub ↗</a>
+    </nav>
+  </header>
+  <main class="policy">
+    <p class="section-kicker">JARVIS · PRIVACY</p>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: 28 December 2026</p>
+    <p>This policy describes the public JARVIS project website and the intended data handling of the current local JARVIS desktop assistant. JARVIS is an independent software project under active development.</p>
+
+    <h2>1. The project website</h2>
+    <p>This website is a static project-information site. It does not provide account registration, contact forms, or project-operated advertising or analytics. The site does not intentionally ask visitors to submit personal information. The website is hosted by GitHub Pages; GitHub may process technical information such as request logs under its own policies and terms.</p>
+
+    <h2>2. The local assistant</h2>
+    <p>The current desktop version is designed to run on the owner's computer. Its voice, wake-word, speech-recognition and text-to-speech components are configured to operate locally. The local language model is served through Ollama on the same computer. Audio and transcripts may be processed by these local components to provide assistant features.</p>
+
+    <h2>3. Gmail connection</h2>
+    <p>When the owner enables Gmail integration, JARVIS uses Google's Gmail API and the permissions approved by the owner. Gmail message content requested by the owner is retrieved from Google to the local computer for reading and summarisation. The OAuth client file and authorisation token are intended to be stored locally in the JARVIS project data directory. They must not be published in a public repository or shared.</p>
+    <p>Email drafts are created in the owner's Gmail account. Sending is designed to require a separate, explicit confirmation from the owner. The owner can revoke the application's Google account access through Google account security settings.</p>
+
+    <h2>4. Third-party services</h2>
+    <p>Features that connect to third-party services are subject to those providers' own privacy policies, permissions and terms. The owner chooses whether to connect an account and what actions to request. Future integrations may change the data flows described here; this policy will be updated as the project evolves.</p>
+
+    <h2>5. Data security and owner control</h2>
+    <p>The project is designed with local processing, owner authentication and permission controls in mind. No software can guarantee absolute security. The owner is responsible for protecting the computer, keeping credentials and tokens private, and reviewing permissions before enabling integrations.</p>
+
+    <h2>6. Children's privacy</h2>
+    <p>The project website is not designed to collect personal information from children. No project-operated account or data submission feature is provided on this site.</p>
+
+    <h2>7. Changes to this policy</h2>
+    <p>This project is evolving. This policy may be updated when features or data practices change. The latest version will be published on this page with its revision date.</p>
+
+    <h2>8. Contact</h2>
+    <p>For questions about this independent project, please use the repository's <a href="https://github.com/11259C010/JARVIS/issues">GitHub Issues</a> page. Do not post passwords, OAuth tokens, private email content or other sensitive information in a public issue.</p>
+    <p><a href="index.html">← Back to JARVIS</a></p>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html"><img src="assets/jarvis-logo.svg" alt="" width="28" height="28"> JARVIS</a>
+    <div class="footer-links"><a href="index.html">Home</a><a href="https://github.com/11259C010/JARVIS">GitHub</a></div>
+  </footer>
+</body>
+</html>
