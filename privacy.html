@@ -41,19 +41,23 @@
     <p>When the owner enables Gmail integration, JARVIS uses Google's Gmail API and the permissions approved by the owner. Gmail message content requested by the owner is retrieved from Google to the local computer for reading and summarisation. The OAuth client file and authorisation token are intended to be stored locally in the JARVIS project data directory. They must not be published in a public repository or shared.</p>
     <p>Email drafts are created in the owner's Gmail account. Sending is designed to require a separate, explicit confirmation from the owner. The owner can revoke the application's Google account access through Google account security settings.</p>
 
-    <h2>4. Third-party services</h2>
+    <h2>4. LinkedIn connection</h2>
+    <p>When the owner enables LinkedIn integration, JARVIS uses LinkedIn OAuth and only the member permissions the owner approves. The planned self-service integration uses OpenID Connect for basic profile identification and the Share on LinkedIn permission to create posts on the authenticated member's behalf. The current integration is intended for locally initiated, owner-approved publishing. It does not claim access to private messages, the full feed, or other restricted LinkedIn data.</p>
+    <p>LinkedIn access tokens and application credentials are intended to remain in the local JARVIS data directory and must never be committed to the public repository or shared. A LinkedIn post is prepared for review and is not published until the owner gives a separate confirmation. The owner can revoke application access through LinkedIn's account and application settings.</p>
+
+    <h2>5. Third-party services</h2>
     <p>Features that connect to third-party services are subject to those providers' own privacy policies, permissions and terms. The owner chooses whether to connect an account and what actions to request. Future integrations may change the data flows described here; this policy will be updated as the project evolves.</p>
 
-    <h2>5. Data security and owner control</h2>
+    <h2>6. Data security and owner control</h2>
     <p>The project is designed with local processing, owner authentication and permission controls in mind. No software can guarantee absolute security. The owner is responsible for protecting the computer, keeping credentials and tokens private, and reviewing permissions before enabling integrations.</p>
 
-    <h2>6. Children's privacy</h2>
+    <h2>7. Children's privacy</h2>
     <p>The project website is not designed to collect personal information from children. No project-operated account or data submission feature is provided on this site.</p>
 
-    <h2>7. Changes to this policy</h2>
+    <h2>8. Changes to this policy</h2>
     <p>This project is evolving. This policy may be updated when features or data practices change. The latest version will be published on this page with its revision date.</p>
 
-    <h2>8. Contact</h2>
+    <h2>9. Contact</h2>
     <p>For questions about this independent project, please use the repository's <a href="https://github.com/11259C010/JARVIS/issues">GitHub Issues</a> page. Do not post passwords, OAuth tokens, private email content or other sensitive information in a public issue.</p>
     <p><a href="index.html">← Back to JARVIS</a></p>
   </main>
