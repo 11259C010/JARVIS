@@ -1,0 +1,34 @@
+# Secrets and OAuth credentials
+credentials.json
+client_secret*.json
+*_token.json
+token.json
+.env
+.env.*
+!.env.example
+
+# Local runtime data and databases
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local models, voice models and generated audio
+*.onnx
+*.wav
+*.mp3
+models/
+voices/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
